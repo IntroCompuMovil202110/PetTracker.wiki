@@ -6,7 +6,7 @@
 
 _Ingeniero de sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software y Redes y Sistemas Distribuidos._
 ### Johan Ferney Garcia Pachon
-![image](https://github.com/JohanGarcia01/Arquitectura/blob/main/Captura.JPG)
+![image](https://github.com/JohanGarcia01/Arquitectura.Net/blob/main/Captura.JPG)
 
 _Ingeniero de sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software y Redes y Sistemas Distribuidos._
 ### Catalina Morales Cárdenas
