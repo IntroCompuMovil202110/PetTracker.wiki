@@ -23,4 +23,9 @@ _Ingeniera de Sistemas de la Pontifica Universidad Javeriana con énfasis en Sis
 ## Entregables
 
 ### Diagrama de Casos de Uso 
-A continuación, se presenta el diagrama de casos de uso inicial del proyecto PetTracker
+A continuación, se presenta el diagrama de casos de uso inicial del proyecto PetTracker.
+![Diagrama de Casos de Uso](https://1drv.ms/u/s!AkJsUXzbBIN60Wyna17OlTmzEIO4?e=mWdP3O)
+
+
+### Diagrama de Clases
+A continuación, se presenta el diagrama de clases de uso inicial del proyecto PetTracker.
