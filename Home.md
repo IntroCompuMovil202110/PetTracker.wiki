@@ -6,6 +6,6 @@
 
 _Ingeniero de sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software y Redes y Sistemas Distribuidos._
 ### Johan Ferney Garcia Pachon
-![image](https://github.com/JohanGarcia01/Arquitectura/blob/main/Johan.jpeg)
+![image]()
 
 _Ingeniero de sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software y Redes y Sistemas Distribuidos._
