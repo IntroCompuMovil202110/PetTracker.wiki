@@ -13,7 +13,7 @@ _Ingeniero de sistemas de la Pontificia Universidad Javeriana con énfasis en Co
 _Ingeniero de sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software y Redes y Sistemas Distribuidos._
 ***
 ### Juliana Garcia Mogollón
-<img src="" width="200">
+<img src="_Ingeniera de Sistemas de la Pontifica Universidad Javeriana con énfasis en Computación Gráfica._" width="200">
 
 _Ingeniera de sistemas de la Pontificia Universidad Javeriana con énfasis en Construcción de Software._
 ***
