@@ -35,9 +35,9 @@ _A continuación, se presenta la propuesta del proyecto por medio de un modelo c
 ### Diagrama de Casos de Uso 
 _A continuación, se presenta el diagrama de casos de uso inicial del proyecto PetTracker._
 
-<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/149721855_10214918961566224_5513266839940938672_o.jpg?_nc_cat=104&ccb=3&_nc_sid=730e14&_nc_eui2=AeEpU4YhFxSt2irC8omPxaCaN95c9X2rBVE33lz1fasFUW-OWSK4RJxIVOod2pVleAE&_nc_ohc=vwiBjD2SXycAX9EcMs9&_nc_ht=scontent-bog1-1.xx&oh=3f15ceb8adc826f259633c00a761b410&oe=604F2D1C" width="700">
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/154864416_10214971921930200_8615139693737528484_n.jpg?_nc_cat=109&ccb=3&_nc_sid=730e14&_nc_eui2=AeFjUsxdfm_Sm0HqE6oZN_bT9EvPPlGHyDz0S88-UYfIPFVreGVuTvKoESQDt_3tr-0&_nc_ohc=GsH43jngg9cAX8kB-mc&_nc_ht=scontent-bog1-1.xx&oh=6ba7701fa5ea76358a40669c3bb50805&oe=605FC9A7" width="700">
 
 ### Diagrama de Clases
 _A continuación, se presenta el diagrama de clases de uso inicial del proyecto PetTracker._
 
-<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/148592095_10214918961366219_5795747453839586759_n.jpg?_nc_cat=111&ccb=3&_nc_sid=730e14&_nc_eui2=AeGALRHHsivvteJ2Ce0QYB5_sPTO9-j9PEiw9M736P08SPOsu0lxioXzSUUTJY2zeOA&_nc_ohc=DvyW_Bz7E5cAX8xp17f&_nc_ht=scontent-bog1-1.xx&oh=5a7065dc6cf74cf9f88b581a29d45cf9&oe=604F66BB" width="700">
+<img src="https://scontent-bog1-1.xx.fbcdn.net/v/t1.0-9/154859979_10214971921890199_8192976668168076559_n.jpg?_nc_cat=101&ccb=3&_nc_sid=730e14&_nc_eui2=AeGImrYW07uxiIm1s0-ldASqvmtyz8vvFO--a3LPy-8U72TJLz9V_s1di3hE8GpmX6c&_nc_ohc=F6xTPrUPbykAX8ITqiF&_nc_ht=scontent-bog1-1.xx&oh=7f0fc0d42157ce03c1c0c38f66906236&oe=606072FD" width="700">
