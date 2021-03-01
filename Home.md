@@ -5,4 +5,4 @@
 
 [2. Diagramas del Proyecto](https://github.com/IntroCompuMovil202110/PetTracker/wiki/Diagramas)
 
-[3. Mockups](a)
+[3. Mockups](https://github.com/IntroCompuMovil202110/PetTracker/wiki/Mockups)
