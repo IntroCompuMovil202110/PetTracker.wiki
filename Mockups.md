@@ -3,9 +3,9 @@
 ![SLIDER - 2 – 1](https://user-images.githubusercontent.com/53007046/109574343-c0623000-7abd-11eb-8826-9a82ab595810.png)
 ## Lista de productos
 ![SLIDER - 2](https://user-images.githubusercontent.com/53007046/109574344-c0fac680-7abd-11eb-83a7-8ff14a041fb2.png)
-
+## Chat
 ![Chat Personal](https://user-images.githubusercontent.com/53007046/109574346-c1935d00-7abd-11eb-8b1d-5c864f7b789e.png)
-
+## Editar Producto
 ![EditarProducto](https://user-images.githubusercontent.com/53007046/109574349-c1935d00-7abd-11eb-8a2a-9ceba1de60b1.png)
 
 ![INICIO](https://user-images.githubusercontent.com/53007046/109574350-c22bf380-7abd-11eb-835b-8f444c4e6cd8.png)
