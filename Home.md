@@ -1,5 +1,6 @@
 # Grupo Vision
 # Proyecto PetTracker
+[Diagramas del Proyecto](https://github.com/IntroCompuMovil202110/PetTracker/wiki/Diagramas)
 ## Integrantes
 ***
 ### Juan Sebastian Santamaria Palomino
