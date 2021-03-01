@@ -1,21 +1,19 @@
 # Mockups PetTracker
-## Detalles de producto
+## Detalles de Producto
 ![SLIDER - 2 – 1](https://user-images.githubusercontent.com/53007046/109574343-c0623000-7abd-11eb-8826-9a82ab595810.png)
-## Lista de productos
+## Lista de Productos
 ![SLIDER - 2](https://user-images.githubusercontent.com/53007046/109574344-c0fac680-7abd-11eb-83a7-8ff14a041fb2.png)
 ## Chat
 ![Chat Personal](https://user-images.githubusercontent.com/53007046/109574346-c1935d00-7abd-11eb-8b1d-5c864f7b789e.png)
 ## Editar Producto
 ![EditarProducto](https://user-images.githubusercontent.com/53007046/109574349-c1935d00-7abd-11eb-8a2a-9ceba1de60b1.png)
-
-![INICIO](https://user-images.githubusercontent.com/53007046/109574350-c22bf380-7abd-11eb-835b-8f444c4e6cd8.png)
-
+## Lista de Chats
 ![Lista de Chats](https://user-images.githubusercontent.com/53007046/109574351-c22bf380-7abd-11eb-9dac-4024e449459f.png)
-
+## Lista Paseadores
 ![ListaPaseadores](https://user-images.githubusercontent.com/53007046/109574353-c2c48a00-7abd-11eb-94f6-6d4e30814637.png)
-
+## Mapa
 ![MAPS – 1](https://user-images.githubusercontent.com/53007046/109574356-c2c48a00-7abd-11eb-87f8-6556ad1e6c9a.png)
-
+## Mapa
 ![MAPS](https://user-images.githubusercontent.com/53007046/109574357-c35d2080-7abd-11eb-9ee1-03a83c92d0c6.png)
 
 ![mockup_mi_perfil](https://user-images.githubusercontent.com/53007046/109574359-c3f5b700-7abd-11eb-847f-2a2d0c11bfa5.png)
