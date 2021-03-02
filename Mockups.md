@@ -15,21 +15,21 @@
 ![MAPS – 1](https://user-images.githubusercontent.com/53007046/109574356-c2c48a00-7abd-11eb-87f8-6556ad1e6c9a.png)
 ## Mapa
 ![MAPS](https://user-images.githubusercontent.com/53007046/109574357-c35d2080-7abd-11eb-9ee1-03a83c92d0c6.png)
-
+## Perfil
 ![mockup_mi_perfil](https://user-images.githubusercontent.com/53007046/109574359-c3f5b700-7abd-11eb-847f-2a2d0c11bfa5.png)
-
+## Perfil
 ![mockup_mi_perfil_toast_cancelar](https://user-images.githubusercontent.com/53007046/109574362-c3f5b700-7abd-11eb-94ee-b6a8eaeee40e.png)
-
+## Perfil
 ![mockup_mi_perfil_toast_guardar](https://user-images.githubusercontent.com/53007046/109574363-c48e4d80-7abd-11eb-8af6-8af910fde522.png)
-
+## Editar Perfil
 ![mockups_editar_perfil](https://user-images.githubusercontent.com/53007046/109574364-c526e400-7abd-11eb-9360-6dabc96a85eb.png)
-
+## Iniciar Sesión
 ![Pantalla Inicio de Sesión](https://user-images.githubusercontent.com/53007046/109574366-c526e400-7abd-11eb-9ec6-aa05ba16e62f.png)
-
+## Mis Publicaciones
 ![Pantalla Mis Publicaciones](https://user-images.githubusercontent.com/53007046/109574367-c5bf7a80-7abd-11eb-9ab9-82ccd24a5c79.png)
-
+## Registro
 ![Pantalla Registro](https://user-images.githubusercontent.com/53007046/109574369-c6581100-7abd-11eb-936c-43c843ac9f66.png)
-
+## Publicar Producto
 ![PublicarProducto](https://user-images.githubusercontent.com/53007046/109574370-c6581100-7abd-11eb-98a8-984c1f6caf33.png)
 
 ![SLIDER - 1 – 1](https://user-images.githubusercontent.com/53007046/109574371-c6f0a780-7abd-11eb-9f5e-822d153f6994.png)
