@@ -31,7 +31,7 @@
 ![Pantalla Registro](https://user-images.githubusercontent.com/53007046/109574369-c6581100-7abd-11eb-936c-43c843ac9f66.png)
 ## Publicar Producto
 ![PublicarProducto](https://user-images.githubusercontent.com/53007046/109574370-c6581100-7abd-11eb-98a8-984c1f6caf33.png)
-
+## Menu Desplegable Home
 ![SLIDER - 1 – 1](https://user-images.githubusercontent.com/53007046/109574371-c6f0a780-7abd-11eb-9f5e-822d153f6994.png)
-
+## Home
 ![SLIDER - 1](https://user-images.githubusercontent.com/53007046/109574372-c6f0a780-7abd-11eb-80f5-c68abca12008.png)
