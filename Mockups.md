@@ -1,4 +1,4 @@
-# Mockups PetTracker
+![mockup_mi_perfil](https://github.com/IntroCompuMovil202110/PetTracker/blob/main/wiki_images/mockup_mi_perfil.png)# Mockups PetTracker
 ## Detalles de Producto
 ![SLIDER - 2 – 1](https://user-images.githubusercontent.com/53007046/109574343-c0623000-7abd-11eb-8826-9a82ab595810.png)
 ## Lista de Productos
