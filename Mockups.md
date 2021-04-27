@@ -1,3 +1,7 @@
+## Ver Perfil Version 2
+![mockup_mi_perfil](https://user-images.githubusercontent.com/60325671/116183590-ca7e6480-a6e3-11eb-9f73-683e42c0285b.png)
+![mockup_mi_perfil_toast_cancelar](https://user-images.githubusercontent.com/60325671/116183593-cc482800-a6e3-11eb-8c68-5f401d217433.png)
+![mockup_mi_perfil_toast_guardar](https://user-images.githubusercontent.com/60325671/116183597-cce0be80-a6e3-11eb-8a8d-4905404de336.png)
 ## Detalles de Producto
 ![SLIDER - 2 – 1](https://user-images.githubusercontent.com/53007046/109574343-c0623000-7abd-11eb-8826-9a82ab595810.png)
 ## Lista de Productos
