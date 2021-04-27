@@ -1,6 +1,8 @@
 ## Ver Perfil Version 2
 ![mockup_mi_perfil](https://user-images.githubusercontent.com/60325671/116183590-ca7e6480-a6e3-11eb-9f73-683e42c0285b.png)
+## Ver Perfil Toast Cancelar
 ![mockup_mi_perfil_toast_cancelar](https://user-images.githubusercontent.com/60325671/116183593-cc482800-a6e3-11eb-8c68-5f401d217433.png)
+## Ver Perfil Toast Guardar
 ![mockup_mi_perfil_toast_guardar](https://user-images.githubusercontent.com/60325671/116183597-cce0be80-a6e3-11eb-8a8d-4905404de336.png)
 ## Detalles de Producto
 ![SLIDER - 2 – 1](https://user-images.githubusercontent.com/53007046/109574343-c0623000-7abd-11eb-8826-9a82ab595810.png)
@@ -18,12 +20,6 @@
 ![MAPS – 1](https://user-images.githubusercontent.com/53007046/109574356-c2c48a00-7abd-11eb-87f8-6556ad1e6c9a.png)
 ## Mapa
 ![MAPS](https://user-images.githubusercontent.com/53007046/109574357-c35d2080-7abd-11eb-9ee1-03a83c92d0c6.png)
-## Perfil
-![mockup_mi_perfil](https://user-images.githubusercontent.com/53007046/109574359-c3f5b700-7abd-11eb-847f-2a2d0c11bfa5.png)
-## Perfil
-![mockup_mi_perfil_toast_cancelar](https://user-images.githubusercontent.com/53007046/109574362-c3f5b700-7abd-11eb-94ee-b6a8eaeee40e.png)
-## Perfil
-![mockup_mi_perfil_toast_guardar](https://user-images.githubusercontent.com/53007046/109574363-c48e4d80-7abd-11eb-8af6-8af910fde522.png)
 ## Editar Perfil
 ![mockups_editar_perfil](https://user-images.githubusercontent.com/53007046/109574364-c526e400-7abd-11eb-9360-6dabc96a85eb.png)
 ## Iniciar Sesión
